@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Otomatis menekan tombol "Skip Ads" / "Lewati iklan" / tutup (✕) pada layar iklan begitu tombol muncul. Hanya membaca teks tombol di layar secara lokal; tidak ada data yang disimpan atau dikirim.</string>
+</resources>

@@ -1,0 +1,88 @@
+# Satu domain per baris. Format hosts ("0.0.0.0 domain") juga didukung.
+# Subdomain ikut terblokir otomatis. Ganti file ini dengan list yang lebih besar
+# (mis. StevenBlack hosts) untuk cakupan lebih luas.
+
+# --- Google / AdMob ---
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+adservice.google.com
+pagead2.googlesyndication.com
+googleads.g.doubleclick.net
+ads.google.com
+admob.com
+app-measurement.com
+google-analytics.com
+ssl.google-analytics.com
+# --- Ad networks ---
+adnxs.com
+taboola.com
+outbrain.com
+criteo.com
+criteo.net
+amazon-adsystem.com
+popads.net
+popcash.net
+propellerads.com
+adsterra.com
+mgid.com
+revcontent.com
+moatads.com
+adform.net
+rubiconproject.com
+pubmatic.com
+openx.net
+smartadserver.com
+casalemedia.com
+advertising.com
+adsrvr.org
+bidswitch.net
+teads.tv
+yieldmo.com
+33across.com
+sharethrough.com
+adcolony.com
+vungle.com
+inmobi.com
+chartboost.com
+ironsrc.com
+supersonicads.com
+unityads.unity3d.com
+applovin.com
+startappservice.com
+smaato.net
+mopub.com
+tapjoy.com
+fyber.com
+mintegral.com
+pangleglobal.com
+byteoversea.com
+# --- Sosial media ads ---
+an.facebook.com
+ads.facebook.com
+ads-api.twitter.com
+ads.twitter.com
+analytics.twitter.com
+ads.linkedin.com
+ads.pinterest.com
+ads.tiktok.com
+analytics.tiktok.com
+ads.yahoo.com
+ads.youtube.com
+# --- Tracker / analytics ---
+scorecardresearch.com
+quantserve.com
+hotjar.com
+mixpanel.com
+segment.io
+amplitude.com
+branch.io
+adjust.com
+appsflyer.com
+kochava.com
+flurry.com
+bugsnag.com
+# --- Ad servers umum ---
+adserver.com
+ad.doubleclick.net
+track.adform.net
